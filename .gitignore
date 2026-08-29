@@ -1,0 +1,16 @@
+*lib/python3.12/site-packages/ctranslate2/_ext.cpython-312-x86_64-linux-gnu.so
+lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-32a4b2a6.so
+lib/python3.12/site-packages/ctranslate2.libs/libctranslate2-06f0541d.so.4.8.0
+lib/python3.12/site-packages/onnxruntime/capi/libonnxruntime.so.1.26.0
+lib/python3.12/site-packages/onnxruntime/capi/onnxruntime_pybind11_state.cpython-312-x86_64-linux-gnu.so
+lib/python3.12/site-packages/nvidia/cuda_nvrtc/lib/libnvrtc.so.12
+lib/python3.12/site-packages/nvidia/cuda_nvrtc/lib/libnvrtc.alt.so.12
+lib/python3.12/site-packages/nvidia/cublas/lib/libcublas.so.12
+lib/python3.12/site-packages/nvidia/cublas/lib/libcublasLt.so.12
+lib/python3.12/site-packages/nvidia/cudnn/lib/libcudnn_ops.so.9
+lib/python3.12/site-packages/nvidia/cudnn/lib/libcudnn_ext.so.9
+lib/python3.12/site-packages/nvidia/cudnn/lib/libcudnn_heuristic.so.9
+lib/python3.12/site-packages/nvidia/cudnn/lib/libcudnn_engines_runtime_compiled.so.9
+lib/python3.12/site-packages/nvidia/cudnn/lib/libcudnn_engines_precompiled.so.9
+lib/python3.12/site-packages/nvidia/cudnn/lib/libcudnn_graph.so.9
+lib/python3.12/site-packages/nvidia/cudnn/lib/libcudnn_adv.so.9
